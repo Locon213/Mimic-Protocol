@@ -146,7 +146,7 @@ jobs:
         GOOS=windows GOARCH=amd64 go build -ldflags="-s -w -X github.com/Locon213/Mimic-Protocol/pkg/version.Version=$VERSION" -o dist/mimic-server-windows-amd64.exe ./cmd/server
 
     - name: Create Release
-      uses: softprops/action-gh-release@v2
+      uses: softprops/action-gh-release@v3
       with:
         tag_name: ${{ env.VERSION }}
         name: Release ${{ env.VERSION }}
